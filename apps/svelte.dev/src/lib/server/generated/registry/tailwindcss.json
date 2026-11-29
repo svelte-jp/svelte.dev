@@ -8,10 +8,10 @@
     "reinink"
   ],
   "homepage": "https://tailwindcss.com",
-  "version": "4.2.4",
-  "downloads": 99136376,
+  "version": "4.3.5",
+  "downloads": 174803994,
   "github_stars": 93525,
-  "updated": "2026-04-21T13:15:55.494Z",
+  "updated": "2026-11-06T15:16:02.164Z",
   "typescript": true,
   "runes": false,
   "last_rune_check_version": "4.1.3"
