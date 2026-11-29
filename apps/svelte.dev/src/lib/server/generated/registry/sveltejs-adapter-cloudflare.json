@@ -1,6 +1,6 @@
 {
   "name": "@sveltejs/adapter-cloudflare",
-  "npm_description": "Adapts SvelteKit applications for Cloudflare Workers or Cloudflare Pages",
+  "npm_description": "Adapts SvelteKit applications for Cloudflare Workers",
   "repo_url": "https://github.com/sveltejs/kit",
   "authors": [
     "rich_harris",
@@ -8,11 +8,11 @@
     "conduitry"
   ],
   "homepage": "https://svelte.dev/docs/kit/adapter-cloudflare",
-  "version": "7.2.8",
-  "downloads": 113233,
+  "version": "9.0.1",
+  "downloads": 629177,
   "github_stars": 20282,
-  "updated": "2026-02-18T19:50:34.276Z",
-  "kit_range": "^2.0.0",
+  "updated": "2026-11-25T20:53:36.324Z",
+  "kit_range": "^3.0.0-next.0",
   "typescript": true,
   "runes": false,
   "last_rune_check_version": "7.0.1"
