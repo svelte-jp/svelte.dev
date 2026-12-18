@@ -6,12 +6,12 @@
     "huntabyte"
   ],
   "homepage": "https://github.com/huntabyte/bits-ui#readme",
-  "version": "2.18.0",
-  "downloads": 483339,
-  "github_stars": 3230,
-  "updated": "2026-04-17T17:02:59.481Z",
+  "version": "2.24.1",
+  "downloads": 2034768,
+  "github_stars": 3709,
+  "updated": "2026-12-11T20:06:16.303Z",
   "svelte_range": "^5.33.0",
-  "kit_range": "2.49.5",
+  "kit_range": "3.1.1",
   "typescript": true,
   "runes": true,
   "last_rune_check_version": "1.3.19"
